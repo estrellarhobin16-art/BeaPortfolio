@@ -1646,7 +1646,7 @@ html { overflow-x: clip; }
   width: min(72vw, 600px);
   aspect-ratio: 1;
   transform: translate(-50%, -50%);
-  background: url("BeaPortfolio-main/ashley-perfumes/assets/ashley-official-logo.jpg") center / contain no-repeat;
+  background: url("ashley-perfumes/assets/ashley-official-logo.jpg") center / contain no-repeat;
   mix-blend-mode: multiply;
   opacity: .24;
   pointer-events: none;
