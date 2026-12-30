@@ -23,8 +23,8 @@
         <a href="#services">Services</a>
         <a href="#business">Business</a>
         <a href="#work-samples">Work Samples</a>
+        <a href="#reviews">Reviews</a>
         <a href="#skills">Skills</a>
-        <a href="#contact" class="nav-cta">Let's connect</a>
       </div>
     </nav>
   </header>
@@ -48,7 +48,6 @@
             <div class="portrait-orbit"></div>
             <img src="assets/bea-selected/beatriz-tayag.jpg" alt="Beatriz Tayag">
           </div>
-          <div class="availability"><i></i> Available for opportunities</div>
         </div>
       </div>
       <div class="hero-ticker" aria-label="Specialties">
@@ -180,7 +179,7 @@
           <span>Customer Care</span>
           <span>Order Fulfillment</span>
         </div>
-        <a class="button button-dark business-summary-link" href="ashley-perfumes/index.html">View business experience <span aria-hidden="true">↗</span></a>
+        <a class="button button-dark business-summary-link" href="BeaPortfolio-main/ashley-perfumes/index.html">Ashley perfume shop <span aria-hidden="true">↗</span></a>
       </div>
     </section>
 
@@ -224,69 +223,85 @@
           </div>
         </div>
         <div class="work-tabs reveal" role="tablist" aria-label="Work sample tools">
-          <button class="work-tab active" type="button" role="tab" aria-selected="true" data-tab="dashboard">Sales Dashboard</button>
-          <button class="work-tab" type="button" role="tab" aria-selected="false" data-tab="support">Support Workspace</button>
-          <button class="work-tab" type="button" role="tab" aria-selected="false" data-tab="catalog">Product Catalog</button>
+          <button class="work-tab active" type="button" role="tab" aria-selected="true" data-tab="agent-performance">Agent Performance</button>
         </div>
 
-        <div class="work-panel active" id="dashboard" role="tabpanel">
-          <div class="demo-bar"><span><b>Demo Data</b> Fictional sample metrics</span><label for="dashboard-range">Date range</label><select id="dashboard-range"><option value="7">Last 7 days</option><option value="30" selected>Last 30 days</option><option value="90">Last 90 days</option></select></div>
-          <div class="metric-grid">
-            <article class="metric-card"><span>Total Revenue</span><strong data-counter="18420" data-prefix="₱">0</strong><small>Demo performance</small></article>
-            <article class="metric-card"><span>Total Orders</span><strong data-counter="286">0</strong><small>Demo performance</small></article>
-            <article class="metric-card"><span>Average Order Value</span><strong data-counter="64.4" data-prefix="₱">0</strong><small>Demo performance</small></article>
-            <article class="metric-card"><span>Conversion Rate</span><strong data-counter="3.8" data-suffix="%">0</strong><small>Demo performance</small></article>
-            <article class="metric-card"><span>Returning Customers</span><strong data-counter="42" data-suffix="%">0</strong><small>Demo performance</small></article>
-            <article class="metric-card"><span>Customer Satisfaction</span><strong data-counter="96" data-suffix="%">0</strong><small>Demo performance</small></article>
-          </div>
-          <div class="dashboard-grid">
-            <article class="dashboard-card sales-chart-card">
-              <div class="card-head"><div><span>Sales performance</span><h3>Revenue trend</h3></div><b>Demo</b></div>
-              <div class="line-chart" id="sales-chart" aria-label="Sales performance chart"></div>
-              <div class="chart-labels"><span>1</span><span>5</span><span>10</span><span>15</span><span>20</span><span>25</span><span>30</span></div>
-            </article>
-            <article class="dashboard-card">
-              <div class="card-head"><div><span>Products</span><h3>Best sellers</h3></div></div>
-              <div class="product-rank"><b>1</b><span><strong>Velvet Bloom</strong><small>48 sold</small></span><em>₱3,840</em></div>
-              <div class="product-rank"><b>2</b><span><strong>Citrus Veil</strong><small>41 sold</small></span><em>₱3,280</em></div>
-              <div class="product-rank"><b>3</b><span><strong>Midnight Oud</strong><small>36 sold</small></span><em>₱3,600</em></div>
-            </article>
-          </div>
-          <div class="dashboard-grid lower">
-            <article class="dashboard-card orders-card">
-              <div class="card-head"><div><span>Fulfillment</span><h3>Recent orders</h3></div></div>
-              <div class="table-tools"><input id="order-search" type="search" placeholder="Search orders or customers" aria-label="Search orders"><select id="order-status-filter" aria-label="Filter order status"><option value="All">All statuses</option><option>Processing</option><option>Shipped</option><option>Delivered</option><option>Refunded</option></select></div>
-              <div class="orders-table" id="orders-table"></div>
-            </article>
-            <article class="dashboard-card">
-              <div class="card-head"><div><span>Stock</span><h3>Inventory status</h3></div></div>
-              <div class="inventory-list"><div><span>Velvet Bloom</span><b class="stock-good">42 units</b></div><div><span>Citrus Veil</span><b class="stock-low">8 units</b></div><div><span>Midnight Oud</span><b class="stock-good">31 units</b></div><div><span>Rose Atelier</span><b class="stock-out">Out of stock</b></div></div>
-            </article>
-          </div>
-        </div>
+        <div class="work-panel active" id="agent-performance" role="tabpanel">
+          <section class="agent-dashboard" aria-labelledby="team-summary-title">
+            <header class="agent-dashboard-header">
+              <div>
+                <h3 id="team-summary-title">Agent Performance Summary</h3>
+                <p>Fictional sample data <span aria-hidden="true">·</span> Updated just now</p>
+              </div>
+            </header>
 
-        <div class="work-panel" id="support" role="tabpanel" hidden>
-          <div class="demo-bar"><span><b>Demo Workspace</b> Fictional customer conversations</span></div>
-          <div class="support-layout">
-            <aside class="support-inbox">
-              <div class="support-search"><input id="ticket-search" type="search" placeholder="Search conversations" aria-label="Search support tickets"></div>
-              <div class="ticket-filters" role="group" aria-label="Ticket status filters"><button class="active" data-filter="All" type="button">All</button><button data-filter="Open" type="button">Open</button><button data-filter="Pending" type="button">Pending</button><button data-filter="Resolved" type="button">Resolved</button></div>
-              <div class="ticket-list" id="ticket-list"></div>
-            </aside>
-            <div class="support-conversation">
-              <div class="conversation-head"><div><span id="ticket-customer">Customer</span><h3 id="ticket-subject">Conversation</h3></div><select id="ticket-status" aria-label="Change ticket status"><option>Open</option><option>Pending</option><option>Resolved</option></select></div>
-              <div class="conversation-body" id="conversation-body"></div>
-              <div class="response-area"><select id="template-select" aria-label="Response template"><option value="">Select a response template</option><option value="tracking">Order tracking</option><option value="delay">Delayed delivery</option><option value="refund">Refund request</option><option value="recommendation">Product recommendation</option><option value="resolved">Resolution message</option></select><textarea id="response-text" rows="3" placeholder="Write a professional customer response..."></textarea><button class="button button-dark" id="send-response" type="button">Send response</button></div>
+            <div class="agent-dashboard-toolbar">
+              <div class="agent-dashboard-breakdown"><span>Breakdown by</span><strong>Agent</strong></div>
+              <label class="agent-filter-control" for="agent-filter">Filter table
+                <select id="agent-filter">
+                  <option value="all">All agents</option>
+                  <option value="Beatriz Tayag">Beatriz Tayag</option>
+                  <option value="Agent 02">Agent 02</option>
+                  <option value="Agent 03">Agent 03</option>
+                  <option value="Agent 04">Agent 04</option>
+                </select>
+              </label>
+              <span class="agent-dashboard-range">Last 7 days</span>
+              <span class="agent-dashboard-range">No comparison</span>
+              <span class="agent-dashboard-range">Auto (Day)</span>
             </div>
-            <aside class="support-details" id="support-details"></aside>
-          </div>
+
+            <h4 class="agent-section-title">Agent Performance Breakdown</h4>
+            <div class="agent-metrics-grid">
+              <article class="agent-metric-card"><span><i class="metric-dot blue"></i>Messages Sent</span><strong id="agent-metric-messages">472</strong></article>
+              <article class="agent-metric-card"><span><i class="metric-dot purple"></i>Unique Conversations Messaged</span><strong id="agent-metric-conversations">320</strong></article>
+              <article class="agent-metric-card"><span><i class="metric-dot pink"></i>Agent Closed Conversations</span><strong id="agent-metric-closed">420</strong></article>
+              <article class="agent-metric-card"><span><i class="metric-dot yellow"></i>CSAT Score</span><strong id="agent-metric-csat">0</strong></article>
+              <article class="agent-metric-card"><span><i class="metric-dot green"></i>One Touch Resolutions</span><strong id="agent-metric-one-touch">158</strong></article>
+              <article class="agent-metric-card"><span><i class="metric-dot orange"></i>Average Replies per Resolution</span><strong id="agent-metric-replies">2.04</strong></article>
+              <article class="agent-metric-card"><span><i class="metric-dot navy"></i>First Replies</span><strong id="agent-metric-first-replies">241</strong></article>
+              <article class="agent-metric-card"><span><i class="metric-dot teal"></i>Median First Response Time <small>(Business Hours)</small></span><strong id="agent-metric-median-first">6 hrs 9 mins</strong></article>
+              <article class="agent-metric-card"><span><i class="metric-dot charcoal"></i>Median Time to First Resolution <small>(Business Hours)</small></span><strong id="agent-metric-median-resolution">6 hrs 9 mins</strong></article>
+              <article class="agent-metric-card"><span><i class="metric-dot red"></i>Average First Response Time <small>(Agent Shift)</small></span><strong id="agent-metric-average-first">6 hrs 32 mins</strong></article>
+              <article class="agent-metric-card"><span><i class="metric-dot sky"></i>Average Time to First Resolution <small>(Agent Shift)</small></span><strong id="agent-metric-average-resolution">7 hrs 15 mins</strong></article>
+            </div>
+
+            <section class="agent-table-card" aria-labelledby="agent-table-title">
+              <header class="agent-table-header">
+                <div>
+                  <h4 id="agent-table-title">Agent Performance Table</h4>
+                  <p>Sample workload, customer satisfaction, response, and resolution metrics.</p>
+                </div>
+                <label class="agent-table-search" for="agent-search">Search agents
+                  <input id="agent-search" type="search" placeholder="Search by name" autocomplete="off">
+                </label>
+              </header>
+              <div class="agent-table-scroll">
+                <table class="agent-performance-table">
+                  <thead>
+                    <tr>
+                      <th scope="col">Agent</th>
+                      <th scope="col">Messages Sent</th>
+                      <th scope="col">Unique Conversations Messaged</th>
+                      <th scope="col">Agent Closed Conversations</th>
+                      <th scope="col">CSAT Score</th>
+                      <th scope="col">One Touch Resolutions</th>
+                      <th scope="col">Average Replies per Resolution</th>
+                      <th scope="col">First Replies</th>
+                      <th scope="col">Median First Response Time</th>
+                      <th scope="col">Median Time to First Resolution</th>
+                      <th scope="col">Average First Response Time</th>
+                      <th scope="col">Average Time to First Resolution</th>
+                    </tr>
+                  </thead>
+                  <tbody id="agent-table-body"></tbody>
+                </table>
+              </div>
+              <p class="agent-row-count" id="agent-row-count" aria-live="polite"></p>
+            </section>
+          </section>
         </div>
 
-        <div class="work-panel" id="catalog" role="tabpanel" hidden>
-          <div class="demo-bar catalog-bar"><span><b>Demo Store</b> Sample products and prices</span><button class="cart-open" id="cart-open" type="button">Cart <b id="cart-count">0</b></button></div>
-          <div class="catalog-toolbar"><input id="product-search" type="search" placeholder="Search perfumes" aria-label="Search products"><div class="category-filters" id="category-filters"><button class="active" type="button" data-category="All">All</button><button type="button" data-category="Men">Men</button><button type="button" data-category="Women">Women</button><button type="button" data-category="Gift Sets">Gift Sets</button></div></div>
-          <div class="product-grid" id="product-grid"></div>
-        </div>
       </div>
     </section>
 
@@ -303,6 +318,56 @@
           <article class="case-card reveal"><span>Customer experience</span><h3>Listen and guide</h3><p>Use calm, professional communication to clarify needs and recommend suitable options without pressure.</p></article>
           <article class="case-card reveal"><span>Inventory</span><h3>Maintain accurate records</h3><p>Record stock movement and monitor low or unavailable items to avoid inconsistent customer commitments.</p></article>
           <article class="case-card reveal"><span>Sales management</span><h3>Turn insights into action</h3><p>Review demand and recurring inquiries to improve product presentation and prioritize customer questions.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews section" id="reviews">
+      <div class="container">
+        <div class="reviews-grid">
+          <div class="reviews-copy reveal">
+            <p class="section-kicker">Client feedback</p>
+            <h2>Feedback that<br><em>speaks for itself.</em></h2>
+            <p>Real messages and reviews from happy clients, shared as they were received.</p>
+          </div>
+          <div class="review-carousel reveal" role="group" aria-label="Client review screenshots" tabindex="0" aria-live="polite">
+            <div class="review-frame">
+              <figure class="review-slide active" aria-hidden="false">
+                <img src="assets/client-review-whatsapp.jpg" alt="WhatsApp client message: “Great! Thanks Beatriz for the great work.”" loading="lazy">
+                <figcaption>WhatsApp · Client message</figcaption>
+              </figure>
+              <figure class="review-slide" aria-hidden="true">
+                <img src="assets/client-review-email-privacy.jpg" alt="Five-star email review praising Beatriz’s professional customer relations and follow-up, with the customer name and order number blurred." loading="lazy">
+                <figcaption>Email · 5-star product review</figcaption>
+              </figure>
+              <figure class="review-slide" aria-hidden="true">
+                <img src="assets/Tayag,Beatriz.Portfolio.Ecommerce.png" alt="Client message praising Beatriz’s skills, experience, and energy during an interview." loading="lazy">
+                <figcaption>Interview feedback · Client message</figcaption>
+              </figure>
+              <figure class="review-slide" aria-hidden="true">
+                <img src="assets/Tayag,Beatriz.Portfolio.Ecommerce (1)-privacy.png" alt="Client message praising Beatriz’s proactive work and the Trustpilot review, with private payout details blurred." loading="lazy">
+                <figcaption>Team feedback · Trustpilot review</figcaption>
+              </figure>
+              <figure class="review-slide" aria-hidden="true">
+                <img src="assets/Tayag,Beatriz.Portfolio.Ecommerce (2)-privacy.png" alt="Sanitized client chat feedback during checkout." loading="lazy">
+                <figcaption>Client chat · Checkout support</figcaption>
+              </figure>
+              <figure class="review-slide" aria-hidden="true">
+                <img src="assets/Tayag,Beatriz.Portfolio.Ecommerce (9)-privacy.png" alt="Five-star Upwork review for Beatriz recommending her customer support services, with the budget constraint hidden." loading="lazy">
+                <figcaption>Upwork · 5-star client review</figcaption>
+              </figure>
+            </div>
+            <button class="review-arrow review-arrow-prev" type="button" aria-label="Previous client review">&#8249;</button>
+            <button class="review-arrow review-arrow-next" type="button" aria-label="Next client review">&#8250;</button>
+            <div class="review-controls" role="group" aria-label="Choose a client review">
+              <button class="review-dot active" type="button" aria-label="Show WhatsApp review" aria-pressed="true"></button>
+              <button class="review-dot" type="button" aria-label="Show 5-star email review" aria-pressed="false"></button>
+              <button class="review-dot" type="button" aria-label="Show interview feedback" aria-pressed="false"></button>
+              <button class="review-dot" type="button" aria-label="Show team feedback" aria-pressed="false"></button>
+              <button class="review-dot" type="button" aria-label="Show checkout chat" aria-pressed="false"></button>
+              <button class="review-dot" type="button" aria-label="Show Upwork review" aria-pressed="false"></button>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -388,7 +453,7 @@
   <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping cart">
     <div class="cart-head"><div><span>Demo store</span><h3>Your cart</h3></div><button id="cart-close" type="button" aria-label="Close cart">×</button></div>
     <div class="cart-items" id="cart-items"></div>
-    <div class="cart-footer"><div><span>Subtotal</span><strong id="cart-subtotal">₱0</strong></div><button class="button button-dark" type="button" id="demo-checkout">Demo checkout — no payment</button></div>
+    <div class="cart-footer"><div><span>Subtotal</span><strong id="cart-subtotal">$0.00</strong></div><button class="button button-dark" type="button" id="demo-checkout">Demo checkout — no payment</button></div>
   </aside>
   <script src="script.js"></script>
 </body>
