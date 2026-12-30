@@ -470,7 +470,11 @@ function addToCart(id) {
 }
 function renderCart() {
   const count = cart.reduce((sum, item) => sum + item.quantity, 0);
-  document.getElementById("cart-count").textContent = count;
+  const cartCount = document.getElementById("cart-count");
+  const cartSubtotal = document.getElementById("cart-subtotal");
+  const cartItems = document.getElementById("cart-items");
+  if (!cartCount || !cartSubtotal || !cartItems) return;
+  cartCount.textContent = count;
   const total = cart.reduce((sum, item) => {
     const product = products.find((entry) => entry.id === item.id);
     return sum + product.price * item.quantity;
